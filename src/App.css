@@ -1,0 +1,37 @@
+@font-face{
+  font-family: Alexandria;
+  src: url("/public/Fonts/Alexandria-Black.ttf");
+  font-weight: 900;
+}
+@font-face{
+  font-family: Alexandria;
+  src: url("/public/Fonts/Alexandria-Regular.ttf");
+  font-weight: normal;
+}
+@font-face{
+  font-family: Alexandria;
+  src: url("/public/Fonts/Alexandria-Bold.ttf");
+  font-weight: bold;
+}
+@font-face{
+  font-family: Alexandria;
+  src: url("/public/Fonts/Alexandria-Light.ttf");
+  font-weight: 200;
+}
+
+.iconButton{
+  transition: all 0.2s !important;
+}
+.iconButton:hover{
+background-color: #c5c5c5 !important;
+box-shadow: 0px 7px 7px rgba(0, 0, 0, 0.4);
+}
+.todoCard:hover{
+  padding-top: 20px;
+  padding-bottom: 20px;
+box-shadow: 0px 7px 7px rgba(0, 0, 0, 0.4);
+
+}
+.iconButton{
+  transition: all 0.2s !important;
+}
